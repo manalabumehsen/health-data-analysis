@@ -1,2 +1,6 @@
-# health-data-analysis
-Interactive project to manage and analyze patient data using Python, including BMI calculation, statistical analysis, charts, and data storage in CSV and SQLite.
+# Mental Data Analysis Project
+
+📊 *Today's Update:*
+- Cleaned and visualized the dataset.
+- Prepared charts and initial insights.
+- Ready for further analysis and exploration
